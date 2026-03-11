@@ -1,0 +1,26 @@
+<DOCTYPE html>
+    <html lang="id">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width-device-width, initial-scale-1.0">
+            <title>login - website sederhana</title>
+            <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+            <div class="container">
+                <h1>login</h1>
+                <form id="loginform">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" required>
+
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" required>
+
+                    <button type="submit">login</button>
+                </form>
+                <p id="error" style="color:red; display: none;">Username atau password salah</p>
+            </div>
+
+            <script src="script/login.js"></script>
+        </body>
+    </html>
